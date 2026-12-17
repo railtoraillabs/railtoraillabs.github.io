@@ -9,5 +9,5 @@
 <rect x="414" y="102" width="162" height="4" fill="#6E747B"/>
 <path d="M430 82 Q446 62 462 62 Q478 62 494 82 Q510 102 526 102 Q542 102 558 82" fill="none" stroke="#C2703D" stroke-width="3" stroke-linecap="round"/>
 <circle cx="430" cy="82" r="4.2" fill="#C2703D"/><circle cx="558" cy="82" r="4.2" fill="#C2703D"/>
-<text x="598" y="102.3" font-family="'Barlow Condensed','Bahnschrift','Arial Narrow',sans-serif" font-stretch="condensed" font-weight="500" font-size="58" letter-spacing="2" fill="#1F2328">RAIL <tspan fill="#C2703D">TO</tspan> RAIL <tspan fill="#C2703D">LABS</tspan></text>
+<text x="598" y="102.3" font-family="'Barlow Condensed','Bahnschrift','Arial Narrow',sans-serif" font-stretch="condensed" font-weight="500" font-size="58" letter-spacing="2" fill="#1F2328">RAIL TO RAIL <tspan fill="#C2703D">LABS</tspan></text>
 </svg>
