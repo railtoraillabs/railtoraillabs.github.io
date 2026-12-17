@@ -5,3 +5,6 @@
 # TEMPORARY: demo only, remove before merging with the demos
 - name: Blog
   link: /blog/
+
+- name: Support
+  link: /support/
