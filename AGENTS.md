@@ -36,6 +36,7 @@ Some of these paths may not exist yet. They are created as the site grows.
 | `_layouts/`, `_includes/` | page templates and reusable parts |
 | `_sass/`, `css/screen.scss` | styles; `_sass/variables.scss` holds the palette, `_sass/fonts.scss` the self-hosted Barlow Condensed |
 | `_posts/` | blog posts, `YYYY-MM-DD-slug.md` |
+| `index.html`, `blog/index.html`, `products/index.html` | the home page and the blog and product listings |
 | `_products/` | product pages; `_template.md` is the example to copy |
 | `eula.md`, `privacy.md`, `support.md` | the legal and support pages (legal text is owner-only, rule 4) |
 | `assets/` | logos, self-hosted fonts, favicon |

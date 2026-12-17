@@ -56,13 +56,9 @@ plugins:
   - jekyll-paginate
 
 exclude:
-  - Gemfile
-  - Gemfile.lock
   - README.md
   - AGENTS.md
   - CLAUDE.md
   - docs/
   - scripts/
   - LICENSE-hydra
-  - vendor/
-  - .bundle/

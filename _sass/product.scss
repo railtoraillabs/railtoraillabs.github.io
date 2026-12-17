@@ -128,28 +128,3 @@
 		color: $paper;
 	}
 }
-
-.home-section {
-	padding: 50px 0;
-	text-align: left;
-
-	h2 {
-		margin: 0 0 25px;
-	}
-}
-
-.latest-posts {
-	list-style: none;
-	margin: 0;
-	padding: 0;
-
-	li {
-		margin-bottom: 12px;
-	}
-
-	.post-date {
-		margin-left: 10px;
-		color: $iron-dark;
-		font-size: 0.9em;
-	}
-}

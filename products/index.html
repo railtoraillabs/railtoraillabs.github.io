@@ -9,4 +9,6 @@ permalink: /products/
 		{% include product-card.html product=product %}
 	{% endfor %}
 </ul>
+{% else %}
+<p class="subtext">No products are currently for sale.</p>
 {% endif %}

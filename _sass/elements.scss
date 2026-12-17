@@ -3,14 +3,18 @@ html, body {
 	padding: 0;
 }
 
-html {
-	background: $tie; // shows below short pages, matches the footer
-}
-
 body {
 	font-family: $body-font;
 	color: $ink;
 	background: $paper;
+	// Keep the footer at the bottom of the window on short pages
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+}
+
+body > footer {
+	margin-top: auto;
 }
 
 a {

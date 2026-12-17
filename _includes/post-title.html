@@ -1,7 +1,8 @@
 <p class="post-details">
 	{% for category in include.post.categories %}
+		{% assign category_slug = category | slugify %}
 		<span class="blog-filter">
-			<a href="{{ site.baseurl }}/category/{{ category | slugify }}/">{{ category | capitalize }}</a>
+			<a href="{{ '/category/' | append: category_slug | append: '/' | relative_url }}">{{ category | capitalize }}</a>
 		</span>
 	{% endfor %}
 	<span class="post-date">{{ include.post.date | date: "%B %d, %Y" }}</span>

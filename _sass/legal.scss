@@ -2,8 +2,6 @@
 	max-width: 75ch;
 	margin: 0 auto;
 	text-align: left;
-	font-family: $body-font;
-	color: $ink;
 	line-height: 1.7;
 
 	.legal-notice {
@@ -21,7 +19,6 @@
 		margin: 0 0 30px;
 		padding-bottom: 20px;
 		border-bottom: 1px solid $rule;
-		font-family: $body-font;
 		font-size: 0.95em;
 		color: $iron-dark;
 
@@ -32,8 +29,6 @@
 
 	.legal-body {
 		h1, h2, h3, h4 {
-			font-family: $heading-font;
-			color: $iron;
 			margin: 2em 0 0.6em;
 			line-height: 1.25;
 		}
@@ -48,10 +43,6 @@
 
 		li {
 			margin-bottom: 0.4em;
-		}
-
-		a {
-			color: $copper-dark;
 		}
 	}
 }

@@ -77,62 +77,6 @@
 	}
 }
 
-// Rich content in posts and legal/page bodies
-.post-content, .legal-body {
-	img {
-		display: block;
-		max-width: 100%;
-		max-height: 360px;
-		width: auto;
-		height: auto;
-		object-fit: contain;
-		margin: 1.5em 0;
-	}
-
-	code {
-		font-family: $mono-font;
-		font-size: 0.9em;
-		background: $paper-alt;
-		padding: 0.1em 0.35em;
-		border-radius: 3px;
-	}
-
-	pre {
-		background: $paper-alt;
-		border: 1px solid $rule;
-		border-radius: 3px;
-		padding: 14px 16px;
-		margin: 0 0 1.5em;
-		overflow-x: auto;
-		line-height: 1.5;
-
-		code {
-			background: none;
-			padding: 0;
-			font-size: 0.9em;
-		}
-	}
-
-	table {
-		border-collapse: collapse;
-		margin: 0 0 1.5em;
-		max-width: 100%;
-		display: block;
-		overflow-x: auto;
-	}
-
-	th, td {
-		border: 1px solid $rule;
-		padding: 8px 14px;
-		text-align: left;
-	}
-
-	th {
-		background: $paper-alt;
-		font-weight: 600;
-	}
-}
-
 .pagination {
 	text-align: center;
 
