@@ -1,0 +1,56 @@
+# ----
+# Site
+
+title: Rail to Rail Labs
+url: "https://railtoraillabs.github.io"
+baseurl: ""
+
+# Values for the jekyll-seo-tag gem (https://github.com/jekyll/jekyll-seo-tag)
+description: Rail to Rail Labs
+
+# -----
+# Build
+
+timezone: Etc/UTC
+
+paginate: 10
+paginate_path: "/blog/:num/"
+permalink: pretty
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: ""
+    values:
+      layout: "page"
+  - scope:
+      path: "index.html"
+    values:
+      layout: "default"
+
+jekyll-archives:
+  enabled:
+    - categories
+
+plugins:
+  - jekyll-archives
+  - jekyll-sitemap
+  - jekyll-seo-tag
+  - jekyll-feed
+  - jekyll-paginate
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - AGENTS.md
+  - CLAUDE.md
+  - docs/
+  - scripts/
+  - LICENSE-hydra
+  - vendor/
+  - .bundle/

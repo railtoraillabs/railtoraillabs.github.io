@@ -1,2 +1,57 @@
-# railtoraillabs.github.io
-Hey! A website!
+# Rail to Rail Labs website
+
+The public website for Rail to Rail Labs, built with Jekyll on GitHub Pages from CloudCannon's Hydra theme.
+
+## Preview locally
+
+On Windows 11: install Ruby with Devkit from rubyinstaller.org (the "with Devkit" build). Then, in PowerShell in this folder:
+
+```
+bundle install
+bundle exec jekyll serve
+```
+
+Open http://localhost:4000.
+
+## Add a page
+
+Create a `.md` file in the top folder with this front matter:
+
+```
+---
+title: About
+layout: page
+---
+```
+
+Add it to `_data/navigation.yml` to show it in the menu.
+
+## Add a blog post
+
+Create `_posts/YYYY-MM-DD-slug.md` with `title` and `categories` in its front matter. When the first post is published, add this to `_data/navigation.yml` to show the Blog menu link:
+
+```
+- name: Blog
+  link: /blog/
+```
+
+## Add a product page
+
+Copy `_products/_template.md` to `_products/<slug>.md`, fill in the front matter, and set `published: true`. The comments in the template explain each field.
+
+## Publish a legal text
+
+1. Open `eula.md` or `privacy.md`.
+2. Replace the placeholder body with the final reviewed Markdown.
+3. Set `effective_date` and `last_updated` in the front matter.
+4. Remove `placeholder: true`.
+
+The EULA must match `installer/EULA.txt` in the add-on's source repo (a plain-text copy). Earlier versions stay in git history.
+
+## Set up the support form
+
+Edit `support.md`. A form embedded from another host would break the no-third-party rule, so link to the form instead.
+
+## One-time GitHub setting
+
+Settings, then Pages, then Build and deployment, then Source: "GitHub Actions".

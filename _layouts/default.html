@@ -1,0 +1,45 @@
+<!doctype html>
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+
+		{% seo %}
+		{% feed_meta %}
+
+		<link rel="stylesheet" href="{{ site.baseurl }}/css/screen.css">
+	</head>
+	<body>
+		<header>
+			<div class="container">
+				<div class="company-name"><a href="{{ site.baseurl }}/">{{ site.title }}</a></div>
+				{% include navigation.html %}
+			</div>
+		</header>
+		{{ content }}
+		<footer>
+			<div class="container">
+				<div class="footer-columns">
+					{% for column in site.data.footer %}
+					<ul class="footer-links">
+						{% for link in column.links %}
+							<li><a href="{% include relative-src.html src=link.link %}">{{ link.name }}</a></li>
+						{% endfor %}
+					</ul>
+					{% endfor %}
+				</div>
+				<p class="copyright">&copy; {{ site.time | date: '%Y' }} Rail to Rail Labs, LLC &bull; <a href="https://github.com/CloudCannon/hydra-jekyll-template">Theme based on Hydra by CloudCannon</a></p>
+			</div>
+		</footer>
+		<script>
+			var openNav = document.getElementById("open-nav");
+			if (openNav) {
+				openNav.onclick = function () {
+					document.body.classList.toggle("nav-open");
+					return false;
+				};
+			}
+		</script>
+	</body>
+</html>
