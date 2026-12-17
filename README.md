@@ -4,14 +4,20 @@ The public website for Rail to Rail Labs, built with Jekyll on GitHub Pages from
 
 ## Preview locally
 
-On Windows 11: install Ruby with Devkit from rubyinstaller.org (the "with Devkit" build). Then, in PowerShell in this folder:
+Needs Ruby 3.2 or newer.
+
+- **Ubuntu (24.04 or later):** `sudo apt install ruby-full build-essential zlib1g-dev`
+- **Windows 11:** install the "with Devkit" build of Ruby from rubyinstaller.org.
+
+Then, in this folder:
 
 ```
+bundle config set --local path vendor/bundle
 bundle install
 bundle exec jekyll serve
 ```
 
-Open http://localhost:4000.
+Open http://localhost:4000; the site rebuilds when you save. The first command installs gems into `vendor/bundle` (ignored by git) instead of the system Ruby, so no `sudo` is needed.
 
 ## Add a page
 
