@@ -49,20 +49,3 @@ Copy `_products/_template.md` to `_products/<slug>.md`, fill in the front matter
 ## Logos
 
 The SVGs in `assets/images/` are copies of the brand kit's logos with the Barlow Condensed font embedded (base64), so they render inside an `<img>` without loading Google Fonts. Regenerate them from the brand kit; do not hand-edit them. The header uses `rail-to-rail-labs-horizontal.svg`.
-
-## Publish a legal text
-
-1. Open `eula.md` or `privacy.md`.
-2. Replace the placeholder body with the final reviewed Markdown.
-3. Set `effective_date` and `last_updated` in the front matter.
-4. Remove `placeholder: true`.
-
-The EULA must match `installer/EULA.txt` in the add-on's source repo (a plain-text copy). Earlier versions stay in git history.
-
-## Set up the support form
-
-Edit `support.md`. A form embedded from another host would break the no-third-party rule, so link to the form instead.
-
-## One-time GitHub setting
-
-Settings, then Pages, then Build and deployment, then Source: "GitHub Actions".
