@@ -1,0 +1,16 @@
+<nav>
+	{% if site.data.navigation.size > 0 %}
+	<a class="nav-toggle" id="open-nav" href="#">&#9776;</a>
+	{% endif %}
+	{% for link in site.data.navigation %}
+		{% assign class = "" %}
+		{% if link.highlight %}
+			{% assign class = class | append: " highlight" %}
+		{% endif %}
+
+		{% if link.link == page.url %}
+			{% assign class = class | append: " active" %}
+		{% endif %}
+		<a href="{% if link.link contains '://' %}{{ link.link }}{% else %}{{ link.link | relative_url }}{% endif %}" class="{{ class }}" {% if link.new_window %}target="_blank" rel="noopener"{% endif %}>{{ link.name }}</a>
+	{% endfor %}
+</nav>

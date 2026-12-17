@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-46 -27 92 54" width="368" height="216">
+<title>Rail to Rail Labs mark</title>
+<style>.m{fill:#1F2328}.s{stroke:#1F2328}@media (prefers-color-scheme:dark){.m{fill:#ECEAE6}.s{stroke:#ECEAE6}}</style>
+<g class="m">
+<rect x="-39.5" y="-24" width="7" height="9"/><rect x="-21.5" y="-24" width="7" height="9"/><rect x="-3.5" y="-24" width="7" height="9"/><rect x="14.5" y="-24" width="7" height="9"/><rect x="32.5" y="-24" width="7" height="9"/>
+<rect x="-39.5" y="15" width="7" height="9"/><rect x="-21.5" y="15" width="7" height="9"/><rect x="-3.5" y="15" width="7" height="9"/><rect x="14.5" y="15" width="7" height="9"/><rect x="32.5" y="15" width="7" height="9"/>
+</g>
+<g class="s" stroke-width="3" stroke-linecap="round">
+<line x1="-43" y1="-15" x2="43" y2="-15"/>
+<line x1="-43" y1="15" x2="43" y2="15"/>
+</g>
+<path class="s" d="M-24 0 Q-18 -13.5 -12 -13.5 Q-6 -13.5 0 0 Q6 13.5 12 13.5 Q18 13.5 24 0" fill="none" stroke-width="3" stroke-linecap="round"/>
+<g class="m"><circle cx="-24" cy="0" r="3.3"/><circle cx="24" cy="0" r="3.3"/></g>
+</svg>

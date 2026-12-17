@@ -1,0 +1,47 @@
+<!doctype html>
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+
+		{% seo %}
+		{% feed_meta %}
+
+		<link rel="icon" href="{{ '/assets/images/favicon.svg' | relative_url }}" type="image/svg+xml">
+		<link rel="apple-touch-icon" href="{{ '/assets/images/apple-touch-icon.png' | relative_url }}">
+		<link rel="stylesheet" href="{{ '/css/screen.css' | relative_url }}">
+	</head>
+	<body>
+		<header>
+			<div class="container">
+				<div class="company-name"><a href="{{ '/' | relative_url }}"><img src="{{ '/assets/images/rail-to-rail-labs-horizontal.svg' | relative_url }}" alt="Rail to Rail Labs"></a></div>
+				{% include navigation.html %}
+			</div>
+		</header>
+		{{ content }}
+		<footer>
+			<div class="container">
+				<div class="footer-columns">
+					{% for column in site.data.footer %}
+					<ul class="footer-links">
+						{% for link in column.links %}
+							<li><a href="{% if link.link contains '://' %}{{ link.link }}{% else %}{{ link.link | relative_url }}{% endif %}">{{ link.name }}</a></li>
+						{% endfor %}
+					</ul>
+					{% endfor %}
+				</div>
+				<p class="copyright">&copy; {{ site.time | date: '%Y' }} Rail to Rail Labs, LLC</p>
+			</div>
+		</footer>
+		<script>
+			var openNav = document.getElementById("open-nav");
+			if (openNav) {
+				openNav.onclick = function () {
+					document.body.classList.toggle("nav-open");
+					return false;
+				};
+			}
+		</script>
+	</body>
+</html>

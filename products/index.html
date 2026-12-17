@@ -1,0 +1,14 @@
+---
+layout: page
+title: Products
+permalink: /products/
+---
+{% if site.products.size > 0 %}
+<ul class="product-cards">
+	{% for product in site.products %}
+		{% include product-card.html product=product %}
+	{% endfor %}
+</ul>
+{% else %}
+<p class="subtext">No products are currently for sale.</p>
+{% endif %}

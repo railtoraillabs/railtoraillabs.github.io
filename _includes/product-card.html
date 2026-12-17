@@ -1,0 +1,8 @@
+<li class="product-card">
+	<h3><a href="{{ include.product.url | relative_url }}">{{ include.product.title }}</a></h3>
+	{% if include.product.summary %}<p>{{ include.product.summary }}</p>{% endif %}
+	<p class="product-labels">
+		{% if include.product.platform %}<span class="product-label">{{ include.product.platform }}</span>{% endif %}
+		{% if include.product.status %}<span class="product-label product-status">{{ include.product.status }}</span>{% endif %}
+	</p>
+</li>

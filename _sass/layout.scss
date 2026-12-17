@@ -1,0 +1,123 @@
+.container, .text-container {
+	margin: 0 auto;
+	position: relative;
+	padding: 0 20px;
+}
+
+.text-container {
+	max-width: 750px;
+}
+
+.container {
+	max-width: 1140px;
+
+	&.max-container {
+		max-width: 100%;
+		padding: 0;
+	}
+}
+
+header {
+	background: $paper;
+	border-top: 4px solid $tie;
+	border-bottom: 1px solid $rule;
+	padding: 12px 0;
+
+	a {
+		text-decoration: none;
+		z-index: 1;
+		position: relative;
+
+		&:hover {
+			text-decoration: none;
+		}
+	}
+
+	.company-name {
+		line-height: 0;
+
+		a {
+			display: inline-block;
+		}
+
+		img {
+			display: block;
+			width: auto;
+			height: 36px;
+
+			@media #{$tablet} {
+				height: 44px;
+			}
+		}
+	}
+}
+
+.content {
+	background: $paper;
+	padding: 1px 0 0 0;
+	position: relative;
+}
+
+section {
+	padding: 100px 0;
+}
+
+section + section {
+	padding-top: 0;
+}
+
+.subtext {
+	margin-top: 10px;
+	text-align: center;
+}
+
+.page h2 {
+	text-align: center;
+}
+
+blockquote {
+	padding: 4px 0 4px 20px;
+	margin: 0 0 20px;
+	border-left: 3px solid $copper;
+	color: $iron-dark;
+	font-style: italic;
+
+	p {
+		margin: 0;
+		color: inherit;
+	}
+}
+
+.page {
+	margin-bottom: 0;
+	padding-bottom: 80px;
+}
+
+.center-text {
+	text-align: center;
+}
+
+.home-section {
+	padding: 50px 0;
+	text-align: left;
+
+	h2 {
+		margin: 0 0 25px;
+	}
+}
+
+.latest-posts {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+
+	li {
+		margin-bottom: 12px;
+	}
+
+	.post-date {
+		margin-left: 10px;
+		color: $iron-dark;
+		font-size: 0.9em;
+	}
+}

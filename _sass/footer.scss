@@ -1,0 +1,43 @@
+.footer-links {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 5px 30px;
+	margin: 0 0 10px;
+	padding: 0;
+
+	li {
+		list-style: none;
+		margin: 5px 0;
+	}
+}
+
+footer {
+	padding: 30px 0 20px;
+	font-size: 1.05em;
+	position: relative;
+	background: $tie;
+	color: $footer-text;
+
+	a {
+		color: $footer-text;
+		text-decoration: none;
+
+		&:hover {
+			color: $paper;
+			text-decoration: underline;
+		}
+	}
+
+	.copyright {
+		font-size: .8em;
+		margin: 0 auto 10px;
+		color: $footer-text;
+
+		text-align: center;
+	}
+
+	.footer-columns {
+		margin: 0;
+	}
+}

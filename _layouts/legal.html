@@ -1,0 +1,17 @@
+---
+layout: page
+---
+<article class="legal">
+	{% if page.placeholder %}
+		<div class="legal-notice" role="note">
+			<strong>This text has not been published yet.</strong>
+		</div>
+	{% endif %}
+	<p class="legal-dates">
+		<span>Effective date: {% if page.effective_date and page.effective_date != "" %}{{ page.effective_date | date: "%B %-d, %Y" }}{% else %}Not set{% endif %}</span>
+		<span>Last updated: {% if page.last_updated and page.last_updated != "" %}{{ page.last_updated | date: "%B %-d, %Y" }}{% else %}Not set{% endif %}</span>
+	</p>
+	<div class="legal-body">
+		{{ content }}
+	</div>
+</article>

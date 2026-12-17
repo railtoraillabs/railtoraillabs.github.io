@@ -1,0 +1,29 @@
+---
+layout: default
+title: Home
+---
+{% if site.products.size > 0 %}
+<section class="home-section">
+	<div class="container">
+		<h2>Products</h2>
+		<ul class="product-cards">
+			{% for product in site.products %}
+				{% include product-card.html product=product %}
+			{% endfor %}
+		</ul>
+	</div>
+</section>
+{% endif %}
+
+{% if site.posts.size > 0 %}
+<section class="home-section">
+	<div class="container">
+		<h2>Latest posts</h2>
+		<ul class="latest-posts">
+			{% for post in site.posts limit: 3 %}
+				<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a><span class="post-date">{{ post.date | date: "%B %-d, %Y" }}</span></li>
+			{% endfor %}
+		</ul>
+	</div>
+</section>
+{% endif %}
