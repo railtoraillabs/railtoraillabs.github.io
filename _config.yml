@@ -7,6 +7,7 @@ baseurl: ""
 
 # Values for the jekyll-seo-tag gem (https://github.com/jekyll/jekyll-seo-tag)
 description: Rail to Rail Labs
+logo: /assets/images/rail-to-rail-labs-badge.svg
 
 # -----
 # Build
@@ -23,6 +24,7 @@ defaults:
       type: "posts"
     values:
       layout: "post"
+      permalink: /blog/:year/:month/:day/:title/
   - scope:
       path: ""
     values:
@@ -31,6 +33,16 @@ defaults:
       path: "index.html"
     values:
       layout: "default"
+  - scope:
+      path: ""
+      type: "products"
+    values:
+      layout: "product"
+
+collections:
+  products:
+    output: true
+    permalink: /products/:name/
 
 jekyll-archives:
   enabled:

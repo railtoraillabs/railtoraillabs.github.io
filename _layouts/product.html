@@ -1,0 +1,35 @@
+---
+layout: default
+---
+<div class="content">
+	<section class="product-header">
+		<div class="container">
+			<h1>{{ page.title }}</h1>
+			{% if page.summary %}<p class="product-summary">{{ page.summary }}</p>{% endif %}
+			<p class="product-labels">
+				{% if page.platform %}<span class="product-label">{{ page.platform }}</span>{% endif %}
+				{% if page.status %}<span class="product-label product-status">{{ page.status }}</span>{% endif %}
+			</p>
+			{% if page.links and page.links.size > 0 %}
+				<p class="product-links">
+					{% for link in page.links %}
+						<a class="product-button" href="{{ link.url }}">{{ link.name }}</a>
+					{% endfor %}
+				</p>
+			{% endif %}
+		</div>
+	</section>
+	<section class="page product-body">
+		<div class="container">
+			{% if page.image %}
+				<img class="product-image" src="{{ page.image | relative_url }}" alt="{{ page.title }}">
+			{% endif %}
+			{{ content }}
+			<p class="product-legal">
+				<a href="{{ '/eula/' | relative_url }}">End-User License Agreement</a> &middot;
+				<a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a> &middot;
+				<a href="{{ '/support/' | relative_url }}">Support</a>
+			</p>
+		</div>
+	</section>
+</div>

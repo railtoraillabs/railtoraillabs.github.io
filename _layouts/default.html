@@ -8,12 +8,14 @@
 		{% seo %}
 		{% feed_meta %}
 
+		<link rel="icon" href="{{ '/assets/images/favicon.svg' | relative_url }}" type="image/svg+xml">
+		<link rel="apple-touch-icon" href="{{ '/assets/images/apple-touch-icon.png' | relative_url }}">
 		<link rel="stylesheet" href="{{ site.baseurl }}/css/screen.css">
 	</head>
 	<body>
 		<header>
 			<div class="container">
-				<div class="company-name"><a href="{{ site.baseurl }}/">{{ site.title }}</a></div>
+				<div class="company-name"><a href="{{ site.baseurl }}/"><img src="{{ '/assets/images/rail-to-rail-labs-badge.svg' | relative_url }}" alt="Rail to Rail Labs"></a></div>
 				{% include navigation.html %}
 			</div>
 		</header>

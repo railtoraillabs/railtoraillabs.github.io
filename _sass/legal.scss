@@ -1,0 +1,57 @@
+.legal {
+	max-width: 75ch;
+	margin: 0 auto;
+	text-align: left;
+	font-family: $body-font;
+	color: $ink;
+	line-height: 1.7;
+
+	.legal-notice {
+		background: $paper-alt;
+		border: 1px solid $rule;
+		border-left: 4px solid $copper;
+		padding: 15px 20px;
+		margin-bottom: 25px;
+	}
+
+	.legal-dates {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 5px 30px;
+		margin: 0 0 30px;
+		padding-bottom: 20px;
+		border-bottom: 1px solid $rule;
+		font-family: $body-font;
+		font-size: 0.95em;
+		color: $iron-dark;
+
+		span {
+			white-space: nowrap;
+		}
+	}
+
+	.legal-body {
+		h1, h2, h3, h4 {
+			font-family: $heading-font;
+			color: $iron;
+			margin: 2em 0 0.6em;
+			line-height: 1.25;
+		}
+
+		p, ul, ol {
+			margin: 0 0 1em;
+		}
+
+		ul, ol {
+			padding-left: 1.6em;
+		}
+
+		li {
+			margin-bottom: 0.4em;
+		}
+
+		a {
+			color: $copper-dark;
+		}
+	}
+}

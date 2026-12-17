@@ -34,7 +34,7 @@ Some of these paths may not exist yet. They are created as the site grows.
 | `_config.yml` | Jekyll and Hydra settings, site name and URL |
 | `_data/navigation.yml`, `_data/footer.yml` | the menu and footer links |
 | `_layouts/`, `_includes/` | page templates and reusable parts |
-| `_sass/`, `css/screen.scss` | styles; `screen.scss` holds the palette and Barlow font setup |
+| `_sass/`, `css/screen.scss` | styles; `_sass/variables.scss` holds the palette, `_sass/fonts.scss` the self-hosted Barlow Condensed |
 | `_posts/` | blog posts, `YYYY-MM-DD-slug.md` |
 | `_products/` | product pages; `_template.md` is the example to copy |
 | `eula.md`, `privacy.md`, `support.md` | the legal and support pages (legal text is owner-only, rule 4) |
@@ -51,8 +51,8 @@ Run from the repository root. Ruby with Bundler is required.
 bundle install
 bundle exec jekyll serve                       # preview at http://localhost:4000
 bundle exec jekyll build
-ruby scripts/check-no-third-party.rb _site
-bundle exec htmlproofer _site --disable-external
+bundle exec ruby scripts/check-no-third-party.rb _site
+bundle exec htmlproofer _site --disable-external --no-enforce-https
 ```
 
 CI runs the same build and checks on every pull request, and deploys on push to `main`.

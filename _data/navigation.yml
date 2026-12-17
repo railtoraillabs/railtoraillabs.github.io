@@ -1,1 +1,7 @@
-[]
+# TEMPORARY: demo only, remove before merging with the demos
+- name: Products
+  link: /products/
+
+# TEMPORARY: demo only, remove before merging with the demos
+- name: Blog
+  link: /blog/

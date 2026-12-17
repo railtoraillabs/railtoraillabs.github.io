@@ -1,18 +1,20 @@
-html {
-	background: #2b2b40;
-}
-
 html, body {
 	margin: 0;
 	padding: 0;
 }
 
+html {
+	background: $tie; // shows below short pages, matches the footer
+}
+
 body {
-	font-family: "San Francisco", "Helvetica Neue", "Helvetica", "Arial";
+	font-family: $body-font;
+	color: $ink;
+	background: $paper;
 }
 
 a {
-	color: #00a4ca;
+	color: $copper-dark;
 	text-decoration: none;
 }
 
@@ -20,35 +22,73 @@ a:hover {
 	text-decoration: underline;
 }
 
+a:focus-visible, .btn:focus-visible, .nav-toggle:focus-visible {
+	outline: 2px solid $copper-dark;
+	outline-offset: 2px;
+}
+
 img {
-	width: 100%;
+	max-width: 100%;
+	height: auto;
+}
+
+h1, h2, h3, h4 {
+	font-family: $heading-font;
+	font-weight: 500;
+	color: $ink;
+	line-height: 1.2;
 }
 
 h1 strong, h2 strong {
-	font-weight: 700;
+	font-weight: 500;
 }
 
 h1 {
-	font-weight: 300;
-	font-size: 2.3em;
+	font-size: 2.6em;
 	margin: 0;
 }
 
 h2 {
-	font-weight: 300;
 	font-size: 2.2em;
 	margin: 0 0 30px 0;
 }
 
 h3 {
+	font-size: 1.5em;
 	margin: 20px 0 10px 0;
 }
 
+h4 {
+	font-size: 1.2em;
+	margin: 20px 0 10px 0;
+}
 
 p, address {
-	font-size: 1.38em;
-	color: #666;
+	font-size: 1.1em;
+	color: $ink;
 	margin-bottom: 20px;
-	font-weight: 300;
-	line-height: 1.4em;
+	line-height: 1.6;
+}
+
+.subtext {
+	color: $iron;
+}
+
+.btn {
+	display: inline-block;
+	padding: 8px 18px;
+	background: $copper-dark;
+	color: $paper;
+	border-radius: 3px;
+	font-family: $heading-font;
+	font-size: 1.1em;
+	letter-spacing: .03em;
+	text-transform: uppercase;
+	transition: background .2s ease-in-out;
+
+	&:hover {
+		background: $copper-darker;
+		color: $paper;
+		text-decoration: none;
+	}
 }
