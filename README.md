@@ -48,9 +48,7 @@ Copy `_products/_template.md` to `_products/<slug>.md`, fill in the front matter
 
 ## Logos
 
-The SVGs in `assets/images/` are copies of the brand kit's logos with the Barlow Condensed font embedded (base64), so they render inside an `<img>` without loading Google Fonts. Regenerate them from the brand kit; do not hand-edit them.
-
-`rail-to-rail-labs-horizontal.svg` (track graphic on the left, "RAIL TO RAIL LABS" on one line) is a site-only variant derived from the badge for the header. It is not part of the brand kit. It uses the badge's graphic geometry and colors unchanged, with the same embedded font.
+The SVGs in `assets/images/` are copies of the brand kit's logos with the Barlow Condensed font embedded (base64), so they render inside an `<img>` without loading Google Fonts. Regenerate them from the brand kit; do not hand-edit them. The header uses `rail-to-rail-labs-horizontal.svg`.
 
 ## Publish a legal text
 
